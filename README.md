@@ -8,5 +8,7 @@ BANKING SYSTEM -- PHASE 1
 Phase 2 :
 Multithreading(array), JDBC, Serverlets(Backend), OAuth and Verifier
 Phase 3 :
+Frontend(javaScript, React)
+phase 4 :
 Deployment(Pages Github, Vercel)
    
